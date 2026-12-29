@@ -1,0 +1,79 @@
+.languageChoice,
+.languageChoice option,
+.answer,
+.qmessage,
+.composer textarea,
+.qinput textarea,
+.intro,
+.page textarea,
+.page input,
+.review,
+.page strong {
+  font-family:
+    'DM Sans Variable', 'Nirmala UI', 'Noto Sans Meetei Mayek', 'Noto Sans Ol Chiki',
+    'Noto Naskh Arabic', sans-serif;
+}
+.answer p,
+.qmessage p,
+.review strong,
+.page textarea {
+  unicode-bidi: plaintext;
+  line-height: 1.7;
+}
+.answer pre,
+.qmessage pre {
+  direction: ltr;
+  text-align: left;
+}
+.languageNote {
+  font-size: 12px;
+  color: #526756;
+  line-height: 1.5;
+}
+.composeTools select.languageChoice {
+  max-width: 109px;
+}
+.intro:lang(hi) h2 {
+  letter-spacing: 0;
+}
+.qbuttons select.languageChoice {
+  width: 85px;
+  padding: 4px;
+  font-size: 11.5px;
+}
+.qb .qline .languageChoice {
+  width: 177px;
+  padding: 6px;
+  font-size: 12px;
+}
+.qb .qline .languageChoice option {
+  font-size: 13px;
+}
+.qb .qline select[aria-label='Spoken translation'] {
+  width: 150px;
+  padding: 6px;
+  font-size: 12px;
+}
+.qb .qpad.voiceControls {
+  overflow-y: auto;
+  max-height: 385px;
+  padding: 4px;
+}
+.qb .voiceControls .languageNote {
+  font-size: 11px;
+  margin-top: -6px;
+}
+.voiceInfo {
+  background: #eef4eb;
+  border-radius: 12px;
+  padding: 11px 14px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.voiceInfo small {
+  flex: 1;
+}
+.voiceInfo .link {
+  font-size: 12px;
+}

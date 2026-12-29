@@ -1,0 +1,124 @@
+.maps .mapTopic {
+  flex: 1;
+  min-width: 170px;
+}
+.maps select {
+  max-width: 65%;
+}
+.mapCanvas {
+  overflow: auto;
+  max-height: 440px;
+  border-radius: 18px;
+  border: 1px solid #dce4d9;
+  background:
+    radial-gradient(#d8dfd6 0.85px, transparent 1px) 0 0/15px 15px,
+    #f8faf6;
+}
+.mapCanvas ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  position: relative;
+}
+.mapCanvas > ul {
+  padding: 24px;
+  width: max-content;
+  margin: auto;
+}
+.mapCanvas li {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 6px 0;
+}
+.mapCanvas li ul {
+  padding-left: 36px;
+}
+.mapCanvas li ul:before,
+.mapCanvas li li:before,
+.mapCanvas li li:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 18px;
+  border-top: 1.5px solid #9bb6a5;
+}
+.mapCanvas li li:before {
+  left: -18px;
+}
+.mapCanvas li li:after {
+  left: -18px;
+  width: 0;
+  top: 0;
+  bottom: 0;
+  border-top: none;
+  border-left: 1.5px solid #9bb6a5;
+}
+.mapCanvas li li:first-child:after {
+  top: 50%;
+}
+.mapCanvas li li:last-child:after {
+  bottom: 50%;
+}
+.mapCanvas li button {
+  display: block;
+  max-width: 195px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 10px 14px;
+  height: auto;
+  line-height: 1.4;
+  border-radius: 14px;
+  background: #205443;
+  color: white;
+  font-size: 14px;
+  text-align: left;
+}
+.mapCanvas button:disabled {
+  opacity: 1;
+  cursor: default;
+}
+.mapCanvas li li button {
+  background: #e1eee3;
+  color: #24493d;
+}
+.mapCanvas li li:nth-child(even) > button {
+  background: #faeacd;
+  color: #714a22;
+}
+.mapCanvas li li li button:disabled {
+  opacity: 1;
+  color: #2f4139;
+  background: white;
+  border: 1px solid #d9e2d7;
+  cursor: default;
+}
+.petTools {
+  max-height: 370px;
+  overflow: auto;
+}
+.petTools .repertoire {
+  grid-template-columns: 1fr 1fr;
+}
+.petTools .repertoire button {
+  font-size: 12px;
+  padding: 9px;
+}
+.qb .qactions button {
+  padding-inline: 7px;
+}
+.voiceHint {
+  font-size: 12px;
+  color: #245941;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 5px 0;
+}
+.qb:has(.voiceHint) .qlog {
+  max-height: 125px;
+}
+.qb .qmessage {
+  flex-shrink: 0;
+}

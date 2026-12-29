@@ -1,0 +1,511 @@
+.quickBody,
+.quickBody #root {
+  background: transparent;
+}
+.quickBody {
+  padding: 14px;
+  font-size: 13px;
+  color: #273c34;
+}
+.qb {
+  position: relative;
+  background: #fffefa;
+  border: 1px solid #d6ddd3;
+  border-radius: 23px;
+  box-shadow:
+    0 4px 12px #192a2329,
+    0 1px 3px #18282014;
+  padding: 12px;
+  user-select: none;
+}
+.qb:after {
+  content: '';
+  position: absolute;
+  left: calc(var(--tip) - 7px);
+  width: 13px;
+  height: 13px;
+  background: #fffefa;
+  transform: rotate(45deg);
+  border: solid #d6ddd3;
+  border-width: 0 1px 1px 0;
+  bottom: -8px;
+}
+.qb.belowPet:after {
+  bottom: auto;
+  top: -8px;
+  transform: rotate(225deg);
+}
+.qh,
+.qline,
+.qbuttons,
+.qactions,
+.qt,
+.qattach,
+.qstatus {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.qh {
+  padding: 0 0 10px;
+}
+.qh button,
+.qbuttons button,
+.qstatus button,
+.petControls button[aria-label$='effects'] {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  padding: 0;
+  border-radius: 50%;
+  color: #596a60;
+}
+.qb button svg,
+.petControls button svg {
+  width: 16px;
+  height: 16px;
+}
+.qh .miniStamp {
+  width: 34px;
+  height: 34px;
+  padding: 2px;
+  margin-right: 4px;
+}
+.qh .miniStamp svg,
+.cast .miniPet {
+  width: 31px;
+  height: 31px;
+}
+.qt {
+  gap: 9px;
+  flex: 1;
+  min-width: 0;
+}
+.qt b {
+  font-size: 15px;
+  letter-spacing: -0.5px;
+}
+.qt small {
+  font-size: 11.5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.qt i {
+  background: #5d996d;
+  border-radius: 50%;
+  width: 6px;
+  height: 6px;
+}
+.qinput {
+  background: white;
+  border: 1px solid #dfe4dc;
+  border-radius: 16px;
+  box-shadow: 0 2px 4px #14242006;
+  transition:
+    border-color 0.16s ease,
+    box-shadow 0.16s ease;
+}
+.qinput:focus-within {
+  border-color: #83ae98;
+  box-shadow: 0 0 0 2px #86ac9126;
+}
+.qinput textarea {
+  resize: none;
+  background: transparent;
+  border: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  padding: 11px 12px 3px;
+  display: block;
+}
+.qbuttons {
+  gap: 3px;
+  padding: 4px 7px 7px;
+}
+.qbuttons select {
+  background: transparent;
+  border: none;
+  width: 70px;
+  padding: 5px;
+  font-size: 12px;
+}
+.qbuttons button.solid {
+  color: white;
+  min-height: 30px;
+}
+.qb .miniStamp .miniPet,
+.qb .cast .miniPet {
+  overflow: hidden;
+  width: 30px;
+  height: 30px;
+}
+.qb .miniStamp {
+  overflow: hidden;
+}
+
+.qb:has(.qattach.full) .qlog {
+  display: none;
+}
+.qb .qstatus {
+  max-height: 60px;
+  overflow: auto;
+}
+.qb .qattach:not(.full) {
+  max-height: 44px;
+  overflow: auto;
+}
+.qbuttons button.solid svg {
+  width: 18px;
+  height: 18px;
+}
+.qbuttons .activeMic {
+  color: #b52f1f;
+  background: #ffeeea;
+}
+.qactions {
+  padding: 8px 0 0;
+  gap: 3px;
+}
+.qactions button,
+.qline button:not(.toggle),
+.qgroup button,
+.cast button {
+  font-size: 12px;
+  letter-spacing: -0.15px;
+  gap: 5px;
+  color: #4c6355;
+  padding: 6px 8px;
+}
+.qactions button svg {
+  width: 14px;
+  height: 14px;
+}
+.qactions button:last-child {
+  background: #ecf2e9;
+  color: #265440;
+}
+.qpad,
+.petControls {
+  display: grid;
+  gap: 12px;
+}
+.qpad {
+  padding: 4px 2px 2px;
+}
+.qgroup,
+.cast {
+  display: flex;
+  background: #eff2eb;
+  padding: 3px;
+  border-radius: 12px;
+  gap: 2px;
+}
+.qgroup button,
+.cast button {
+  flex: 1;
+  padding: 6px;
+  font-size: 11.5px;
+}
+.qgroup button[aria-pressed='true'],
+.cast button[aria-pressed='true'] {
+  background: #fff;
+  box-shadow: 0 1px 3px #24493921;
+  color: #1b503d;
+}
+.qline,
+.qattach,
+.qstatus {
+  justify-content: space-between;
+}
+.qline button.solid {
+  color: #fff;
+}
+.qline small {
+  display: block;
+  font-size: 11px;
+}
+.qline input[type='range'] {
+  accent-color: #235747;
+  width: 38%;
+  padding: 0;
+}
+.qclock {
+  text-align: center;
+  font-size: 36px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -1.5px;
+}
+.qlog {
+  overflow: auto;
+  max-height: 172px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 0 10px;
+  user-select: text;
+}
+.qmessage {
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  padding: 5px 7px;
+}
+.qmessage pre {
+  overflow: auto;
+}
+.qmessage.user {
+  align-self: flex-end;
+  max-width: 90%;
+  background: #e6efe3;
+  border-radius: 12px 12px 4px 12px;
+  padding: 8px 11px;
+}
+.qmessage p {
+  color: #253d32;
+  white-space: pre-wrap;
+}
+.qmessage .qbuttons {
+  padding: 2px 0 0;
+}
+.qmessage button {
+  width: 23px;
+  height: 23px;
+}
+.qmessage button svg {
+  width: 13px;
+  height: 13px;
+}
+.qstatus {
+  margin-top: 8px;
+  background: #e8f3e8;
+  border-radius: 11px;
+  font-size: 12px;
+  padding: 7px 9px;
+  overflow-wrap: anywhere;
+}
+.qstatus.warn {
+  background: #ffedde;
+  color: #874023;
+}
+.qattach {
+  padding: 0 4px 6px;
+  overflow-wrap: anywhere;
+}
+.qattach img {
+  max-height: 34px;
+  max-width: 65px;
+  border-radius: 5px;
+}
+.qattach.full img {
+  max-height: 130px;
+  max-width: 245px;
+}
+.qattach button {
+  font-size: 12px;
+  padding: 4px;
+}
+.qb:has(.qattach) .qlog {
+  max-height: 65px;
+}
+.repertoire {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.repertoire button {
+  flex-direction: column;
+  color: #315542;
+  font-size: 12px;
+  background: #edf3e9;
+  padding: 11px 7px;
+}
+.repertoire button:nth-child(3n + 1) {
+  background: #fff0e3;
+  color: #9c542e;
+}
+.repertoire button:nth-child(3n + 2) {
+  background: #ebf1fb;
+  color: #425b7e;
+}
+.repertoire button svg {
+  width: 21px;
+  height: 21px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .repertoire button:hover {
+    box-shadow: inset 0 0 0 1px currentColor;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .qb .qmessage:last-child,
+  .qb .qstatus {
+    animation: appear 0.18s var(--out);
+  }
+  @keyframes appear {
+    from {
+      opacity: 0;
+      transform: translateY(3px);
+    }
+  }
+}
+.pet.groove .creature {
+  animation: groove 1s ease-in-out infinite;
+}
+.pet.species1.groove .creature {
+  animation: shuffle 0.8s ease-in-out infinite;
+}
+.pet.species2.groove .creature {
+  animation: bounceBeat 0.75s ease-in-out infinite;
+}
+.pet.groove .head {
+  animation: beatNod 0.5s ease-in-out infinite;
+}
+.pet.groove .arm,
+.pet.drum .arm {
+  transform-origin: 70% 15%;
+  animation: beatHands 0.5s ease-in-out infinite;
+}
+.pet.groove .leftArm,
+.pet.drum .leftArm {
+  animation-delay: -0.25s;
+}
+.pet.groove .foot {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: stepBeat 1s ease-in-out infinite;
+}
+.pet.groove .body > g:nth-of-type(1) .foot {
+  animation-delay: -0.5s;
+}
+.pet.treat .head {
+  animation: nibble 0.5s ease-in-out 4;
+}
+.pet .treatProp {
+  animation: snack 1s ease-in-out 2;
+}
+.pet .drumProp {
+  animation: drumTap 0.25s ease-in-out infinite;
+}
+.pet.spin .creature {
+  transform-origin: center;
+  animation: twirl 1s ease-in-out 2;
+}
+.pet.stretch .creature {
+  animation: stretch 2s ease-in-out both;
+}
+.pet.stretch .arm {
+  transform-origin: 70% 15%;
+  animation: reach 2s ease-in-out both;
+}
+.pet.peek .head {
+  animation: peek 2s ease-in-out both;
+}
+.pet.carry .creature {
+  transform-origin: 50% 15%;
+  animation: carry 0.5s ease-in-out infinite alternate;
+}
+@keyframes groove {
+  0%,
+  100% {
+    transform: translateX(-4px) rotate(-5deg);
+  }
+  25%,
+  75% {
+    transform: translateY(-6px) scaleY(1.02);
+  }
+  50% {
+    transform: translateX(4px) rotate(5deg);
+  }
+}
+@keyframes shuffle {
+  0%,
+  100% {
+    transform: translateX(-10px) rotate(-6deg);
+  }
+  50% {
+    transform: translateX(10px) rotate(6deg);
+  }
+}
+@keyframes bounceBeat {
+  0%,
+  100% {
+    transform: scaleY(0.93);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes beatNod {
+  50% {
+    transform: translateY(7px) rotate(3deg);
+  }
+}
+@keyframes beatHands {
+  0%,
+  100% {
+    transform: rotate(-18deg);
+  }
+  50% {
+    transform: rotate(-100deg);
+  }
+}
+@keyframes stepBeat {
+  30% {
+    transform: translateY(-9px) rotate(-12deg);
+  }
+}
+@keyframes nibble {
+  50% {
+    transform: translateY(12px) rotate(3deg);
+  }
+}
+@keyframes snack {
+  50% {
+    transform: translateY(-7px);
+  }
+}
+@keyframes drumTap {
+  50% {
+    transform: translateY(3px);
+  }
+}
+@keyframes twirl {
+  0% {
+    transform: rotate(0);
+  }
+  45% {
+    transform: translateY(-10px) rotate(165deg) scale(0.88);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@keyframes stretch {
+  40%,
+  65% {
+    transform: scale(0.94, 1.06);
+  }
+}
+@keyframes reach {
+  40%,
+  65% {
+    transform: rotate(-115deg);
+  }
+}
+@keyframes peek {
+  25%,
+  45% {
+    transform: rotate(-10deg);
+  }
+  70% {
+    transform: rotate(8deg);
+  }
+}
+@keyframes carry {
+  from {
+    transform: rotate(-6deg);
+  }
+  to {
+    transform: rotate(6deg);
+  }
+}

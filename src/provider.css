@@ -1,0 +1,114 @@
+.connection fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.chooseLLM {
+  background: #eff2ec;
+  border: 1px solid #e5e9e2;
+  padding: 3px;
+  display: flex;
+  border-radius: 13px;
+  gap: 3px;
+  width: fit-content;
+}
+.chooseLLM button {
+  font-size: 13px;
+  flex: 1;
+  min-width: 130px;
+  color: #6a736d;
+}
+.chooseLLM button[aria-pressed='true'] {
+  color: #224f40;
+  background: white;
+  box-shadow: 0 1px 4px #14332418;
+  font-weight: 650;
+}
+.connectionPair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.connection label span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.connection .removeCustom {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 500;
+}
+.removeCustom input {
+  width: auto;
+  accent-color: #245646;
+}
+.connection .testReport {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  padding: 6px 9px;
+  border-radius: 9px;
+  background: #fff1e6;
+  color: #923d21;
+  overflow-wrap: anywhere;
+}
+.connection .testReport.success {
+  background: #e7f2e6;
+  color: #28543e;
+}
+.testReport svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+.connection.slim {
+  max-height: 392px;
+  overflow: auto;
+  padding: 3px;
+}
+.slim fieldset {
+  gap: 7px;
+}
+.slim .connectionPair {
+  grid-template-columns: 1fr;
+  gap: 9px;
+}
+.slim input {
+  padding: 6px 10px;
+}
+.slim label {
+  gap: 4px;
+  font-size: 12px;
+}
+.slim .chooseLLM {
+  width: 100%;
+}
+.slim .chooseLLM button {
+  font-size: 12px;
+  min-width: 0;
+}
+.slim .actionsBar {
+  gap: 6px;
+}
+.slim .actionsBar button {
+  font-size: 12px;
+  padding: 5px;
+  min-height: 34px;
+  flex: 1;
+}
+.slim small {
+  font-size: 11px;
+}
+.qactions .providerLink {
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  font-size: 11px;
+}

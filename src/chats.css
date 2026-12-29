@@ -1,0 +1,114 @@
+.chatBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px;
+}
+.chatBar button {
+  gap: 4px;
+  padding: 7px 6px;
+  min-width: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--green);
+  white-space: nowrap;
+}
+.chatBar svg {
+  width: 14px;
+  height: 14px;
+}
+.chatBar button:last-child {
+  color: #95442d;
+}
+aside .chatBar {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  row-gap: 5px;
+  border-bottom: 1px solid var(--edge);
+  padding-bottom: 9px;
+}
+aside .chatBar button:first-child {
+  grid-column: 1/-1;
+  background: #245843;
+  color: white;
+  font-size: 14px;
+  height: 37px;
+  gap: 8px;
+}
+aside .chatBar button:first-child:hover {
+  background: #153d2e;
+}
+aside .chatBar button:last-child,
+aside .chatBar button:nth-child(2) {
+  padding-inline: 2px;
+}
+aside .chatBar + nav {
+  margin-top: 10px;
+}
+.qb .chatBar {
+  border-top: 1px solid #e0e6dc;
+  padding: 3px 0;
+  margin: 0 0 5px;
+}
+.qb:has(.chatBar) .qlog {
+  max-height: 134px;
+}
+.qb:has(.voiceHint) .qlog {
+  max-height: 95px;
+}
+.qb:has(.qattach) .qlog {
+  max-height: 46px;
+}
+.chatList input {
+  width: 100%;
+  margin-bottom: 10px;
+}
+.chatList > div {
+  max-height: 310px;
+  overflow: auto;
+}
+.chatList > div button {
+  width: 100%;
+  gap: 12px;
+  padding: 12px 8px;
+  justify-content: flex-start;
+  text-align: left;
+  border-bottom: 1px solid var(--edge);
+}
+.chatList span {
+  min-width: 0;
+}
+.chatList b,
+.chatList small {
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.chatList b {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.clearPrompt p {
+  margin: 0 0 14px;
+  line-height: 1.5;
+}
+.clearPrompt .solid {
+  background: #933c2c;
+}
+@media (max-height: 730px) {
+  aside .brand {
+    height: 57px;
+  }
+  aside nav {
+    gap: 2px;
+  }
+  aside nav button {
+    height: 37px;
+  }
+  aside .petPicker {
+    padding-bottom: 8px;
+    margin-bottom: 5px;
+  }
+}
